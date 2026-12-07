@@ -1,0 +1,107 @@
+{
+  "tabs": {
+    "mail": "Mail"
+  },
+  "integrations": {
+    "hint": "Give this project's agents the carapamail_* mail tools over the board MCP server — the board calls CarapaMail with the project token, which never reaches the sandbox.",
+    "token": {
+      "label": "Carapa-Mail Token",
+      "placeholder": "Per-account MCP token from the carapa-mail setup UI",
+      "hint": "Per-account carapa-mail MCP token (encrypted at rest)",
+      "configuredPlaceholder": "••••••••  (configured — enter to replace)"
+    }
+  },
+  "mail": {
+    "setup": "Add a CarapaMail token in project settings to open this mailbox.",
+    "connecting": "Connecting to mail…",
+    "noAccounts": "No mail accounts are available for this project.",
+    "account": "Mail account",
+    "requestFailed": "Mail request failed",
+    "sendFailedHint": "Your draft is retained. If the connection was interrupted, check delivery before sending again.",
+    "attachmentDownloadFailed": "Attachment download failed",
+    "backToMessages": "Back to messages",
+    "folder": "Mail folder",
+    "refresh": "Refresh mail",
+    "composeButton": "Compose",
+    "search": {
+      "label": "Search mail",
+      "placeholder": "Search this folder"
+    },
+    "markRead": "Mark read",
+    "markUnread": "Mark unread",
+    "star": "Star",
+    "unstar": "Unstar",
+    "starred": "Starred",
+    "starredOnly": "Starred only",
+    "moveToTrash": "Move to Trash",
+    "resumeDraft": "Resume draft",
+    "compose": {
+      "to": "To",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send"
+    },
+    "discardDraft": "Discard draft",
+    "receivingDisabled": "Receiving is disabled for this account.",
+    "noSubject": "(No subject)",
+    "resize": "Resize message list and reader",
+    "list": {
+      "loading": "Loading messages…",
+      "noMatches": "No matching messages.",
+      "noStarred": "No starred messages.",
+      "empty": "This folder is empty.",
+      "selectAll": "Select all messages on this page",
+      "selectPage": "Select page",
+      "selectMessage": "Select {{subject}}",
+      "message": "message",
+      "unknownSender": "(Unknown sender)",
+      "unread": "Unread",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "detail": {
+      "loading": "Loading message and checking mail filters…",
+      "from": "From:",
+      "to": "To:",
+      "cc": "Cc:",
+      "date": "Date:",
+      "unknownDate": "Unknown",
+      "reply": "Reply",
+      "sendToProject": "Send to project",
+      "openLink": "Open link: {{url}}",
+      "noBody": "(No message body)"
+    },
+    "discardDialog": {
+      "title": "Discard unsent draft?",
+      "description": "Your current draft will be removed.",
+      "keep": "Keep draft"
+    },
+    "moveDialog": {
+      "trashTitle": "Choose Trash folder",
+      "title": "Move messages",
+      "trashDescription": "This account does not identify its Trash folder. Choose where to move the selected messages.",
+      "description_one": "Choose a destination for {{count}} message.",
+      "description_other": "Choose a destination for {{count}} messages.",
+      "chooseFolder": "Choose folder",
+      "destinationFolder": "Destination folder"
+    },
+    "viewContext": {
+      "folder": "Mail · {{folder}}",
+      "selected": "Mail · {{folder}} · {{count}} selected",
+      "open": "Mail · {{folder}} · message {{uid}}"
+    },
+    "forward": {
+      "title": "Send to project",
+      "description": "Hand this message, with the selected attachments, to the chat agent of another project as a new conversation.",
+      "targetProject": "Target project",
+      "chooseProject": "Choose project",
+      "note": "Note for the agent (optional)",
+      "notePlaceholder": "What should the agent do with this mail?",
+      "attachment": "Forward attachment {{name}}",
+      "submit": "Send to project",
+      "sent": "Sent to {{project}}.",
+      "openChat": "Open chat",
+      "dismiss": "Dismiss"
+    }
+  }
+}

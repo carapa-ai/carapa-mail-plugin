@@ -1,0 +1,107 @@
+{
+  "tabs": {
+    "mail": "E-Mail"
+  },
+  "integrations": {
+    "hint": "Gib den Agents dieses Projekts die carapamail_*-Mail-Tools über den Board-MCP-Server — das Board ruft CarapaMail mit dem Projekt-Token auf, der niemals in die Sandbox gelangt.",
+    "token": {
+      "label": "Carapa-Mail-Token",
+      "placeholder": "MCP-Token pro Konto aus der carapa-mail-Einrichtung",
+      "hint": "carapa-mail-MCP-Token pro Konto (verschlüsselt gespeichert)",
+      "configuredPlaceholder": "••••••••  (konfiguriert — zum Ersetzen eingeben)"
+    }
+  },
+  "mail": {
+    "setup": "Füge in den Projekteinstellungen ein CarapaMail-Token hinzu, um dieses Postfach zu öffnen.",
+    "connecting": "Verbindung zur Mail wird hergestellt…",
+    "noAccounts": "Für dieses Projekt sind keine Mail-Konten verfügbar.",
+    "account": "Mail-Konto",
+    "requestFailed": "Mail-Anfrage fehlgeschlagen",
+    "sendFailedHint": "Dein Entwurf bleibt erhalten. Falls die Verbindung unterbrochen wurde, prüfe die Zustellung, bevor du erneut sendest.",
+    "attachmentDownloadFailed": "Download des Anhangs fehlgeschlagen",
+    "backToMessages": "Zurück zu den Nachrichten",
+    "folder": "Mail-Ordner",
+    "refresh": "Mail aktualisieren",
+    "composeButton": "Verfassen",
+    "search": {
+      "label": "Mail durchsuchen",
+      "placeholder": "Diesen Ordner durchsuchen"
+    },
+    "markRead": "Als gelesen markieren",
+    "markUnread": "Als ungelesen markieren",
+    "star": "Mit Stern markieren",
+    "unstar": "Stern entfernen",
+    "starred": "Mit Stern markiert",
+    "starredOnly": "Nur mit Stern",
+    "moveToTrash": "In den Papierkorb",
+    "resumeDraft": "Entwurf fortsetzen",
+    "compose": {
+      "to": "An",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "send": "Senden"
+    },
+    "discardDraft": "Entwurf verwerfen",
+    "receivingDisabled": "Der Empfang ist für dieses Konto deaktiviert.",
+    "noSubject": "(Kein Betreff)",
+    "resize": "Größe von Nachrichtenliste und Leseansicht ändern",
+    "list": {
+      "loading": "Nachrichten werden geladen…",
+      "noMatches": "Keine passenden Nachrichten.",
+      "noStarred": "Keine Nachrichten mit Stern.",
+      "empty": "Dieser Ordner ist leer.",
+      "selectAll": "Alle Nachrichten dieser Seite auswählen",
+      "selectPage": "Seite auswählen",
+      "selectMessage": "{{subject}} auswählen",
+      "message": "Nachricht",
+      "unknownSender": "(Unbekannter Absender)",
+      "unread": "Ungelesen",
+      "previous": "Zurück",
+      "next": "Weiter"
+    },
+    "detail": {
+      "loading": "Nachricht wird geladen und Mail-Filter werden geprüft…",
+      "from": "Von:",
+      "to": "An:",
+      "cc": "Cc:",
+      "date": "Datum:",
+      "unknownDate": "Unbekannt",
+      "reply": "Antworten",
+      "sendToProject": "An Projekt senden",
+      "openLink": "Link öffnen: {{url}}",
+      "noBody": "(Kein Nachrichtentext)"
+    },
+    "discardDialog": {
+      "title": "Nicht gesendeten Entwurf verwerfen?",
+      "description": "Dein aktueller Entwurf wird entfernt.",
+      "keep": "Entwurf behalten"
+    },
+    "moveDialog": {
+      "trashTitle": "Papierkorb-Ordner wählen",
+      "title": "Nachrichten verschieben",
+      "trashDescription": "Dieses Konto gibt seinen Papierkorb-Ordner nicht an. Wähle, wohin die ausgewählten Nachrichten verschoben werden sollen.",
+      "description_one": "Wähle ein Ziel für {{count}} Nachricht.",
+      "description_other": "Wähle ein Ziel für {{count}} Nachrichten.",
+      "chooseFolder": "Ordner wählen",
+      "destinationFolder": "Zielordner"
+    },
+    "viewContext": {
+      "folder": "Mail · {{folder}}",
+      "selected": "Mail · {{folder}} · {{count}} ausgewählt",
+      "open": "Mail · {{folder}} · Nachricht {{uid}}"
+    },
+    "forward": {
+      "title": "An Projekt senden",
+      "description": "Übergib diese Nachricht mit den ausgewählten Anhängen dem Chat-Agenten eines anderen Projekts als neue Unterhaltung.",
+      "targetProject": "Zielprojekt",
+      "chooseProject": "Projekt wählen",
+      "note": "Notiz für den Agenten (optional)",
+      "notePlaceholder": "Was soll der Agent mit dieser E-Mail tun?",
+      "attachment": "Anhang {{name}} weiterleiten",
+      "submit": "An Projekt senden",
+      "sent": "An {{project}} gesendet.",
+      "openChat": "Chat öffnen",
+      "dismiss": "Schließen"
+    }
+  }
+}

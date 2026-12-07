@@ -1,0 +1,108 @@
+{
+  "tabs": {
+    "mail": "E-mail"
+  },
+  "integrations": {
+    "hint": "Oferă agenților acestui proiect uneltele de mail carapamail_* prin serverul MCP al boardului — boardul apelează CarapaMail cu tokenul proiectului, care nu ajunge niciodată în sandbox.",
+    "token": {
+      "label": "Token Carapa-Mail",
+      "placeholder": "Token MCP per cont din interfața de configurare carapa-mail",
+      "hint": "Token MCP carapa-mail per cont (criptat la stocare)",
+      "configuredPlaceholder": "••••••••  (configurat — introdu pentru a înlocui)"
+    }
+  },
+  "mail": {
+    "setup": "Adaugă un token CarapaMail în setările proiectului pentru a deschide această căsuță poștală.",
+    "connecting": "Se conectează la mail…",
+    "noAccounts": "Nu există conturi de mail disponibile pentru acest proiect.",
+    "account": "Cont de mail",
+    "requestFailed": "Cererea de mail a eșuat",
+    "sendFailedHint": "Ciorna ta este păstrată. Dacă conexiunea a fost întreruptă, verifică livrarea înainte de a trimite din nou.",
+    "attachmentDownloadFailed": "Descărcarea atașamentului a eșuat",
+    "backToMessages": "Înapoi la mesaje",
+    "folder": "Folder de mail",
+    "refresh": "Reîmprospătează mailul",
+    "composeButton": "Scrie",
+    "search": {
+      "label": "Caută în mail",
+      "placeholder": "Caută în acest folder"
+    },
+    "markRead": "Marchează ca citit",
+    "markUnread": "Marchează ca necitit",
+    "star": "Marchează cu stea",
+    "unstar": "Elimină steaua",
+    "starred": "Cu stea",
+    "starredOnly": "Doar cu stea",
+    "moveToTrash": "Mută în Coș",
+    "resumeDraft": "Reia ciorna",
+    "compose": {
+      "to": "Către",
+      "subject": "Subiect",
+      "message": "Mesaj",
+      "send": "Trimite"
+    },
+    "discardDraft": "Renunță la ciornă",
+    "receivingDisabled": "Primirea este dezactivată pentru acest cont.",
+    "noSubject": "(Fără subiect)",
+    "resize": "Redimensionează lista de mesaje și cititorul",
+    "list": {
+      "loading": "Se încarcă mesajele…",
+      "noMatches": "Niciun mesaj potrivit.",
+      "noStarred": "Niciun mesaj cu stea.",
+      "empty": "Acest folder este gol.",
+      "selectAll": "Selectează toate mesajele de pe această pagină",
+      "selectPage": "Selectează pagina",
+      "selectMessage": "Selectează {{subject}}",
+      "message": "mesaj",
+      "unknownSender": "(Expeditor necunoscut)",
+      "unread": "Necitit",
+      "previous": "Anterior",
+      "next": "Următorul"
+    },
+    "detail": {
+      "loading": "Se încarcă mesajul și se verifică filtrele de mail…",
+      "from": "De la:",
+      "to": "Către:",
+      "cc": "Cc:",
+      "date": "Data:",
+      "unknownDate": "Necunoscută",
+      "reply": "Răspunde",
+      "sendToProject": "Trimite la proiect",
+      "openLink": "Deschide linkul: {{url}}",
+      "noBody": "(Fără conținut de mesaj)"
+    },
+    "discardDialog": {
+      "title": "Renunți la ciorna netrimisă?",
+      "description": "Ciorna ta curentă va fi eliminată.",
+      "keep": "Păstrează ciorna"
+    },
+    "moveDialog": {
+      "trashTitle": "Alege folderul Coș",
+      "title": "Mută mesajele",
+      "trashDescription": "Acest cont nu își identifică folderul Coș. Alege unde să fie mutate mesajele selectate.",
+      "description_one": "Alege o destinație pentru {{count}} mesaj.",
+      "description_few": "Alege o destinație pentru {{count}} mesaje.",
+      "description_other": "Alege o destinație pentru {{count}} de mesaje.",
+      "chooseFolder": "Alege folderul",
+      "destinationFolder": "Folder de destinație"
+    },
+    "viewContext": {
+      "folder": "Mail · {{folder}}",
+      "selected": "Mail · {{folder}} · {{count}} selectate",
+      "open": "Mail · {{folder}} · mesajul {{uid}}"
+    },
+    "forward": {
+      "title": "Trimite la proiect",
+      "description": "Trimite acest mesaj, cu atașamentele selectate, agentului de chat al unui alt proiect ca o conversație nouă.",
+      "targetProject": "Proiect țintă",
+      "chooseProject": "Alege proiectul",
+      "note": "Notă pentru agent (opțional)",
+      "notePlaceholder": "Ce ar trebui să facă agentul cu acest mail?",
+      "attachment": "Redirecționează atașamentul {{name}}",
+      "submit": "Trimite la proiect",
+      "sent": "Trimis la {{project}}.",
+      "openChat": "Deschide conversația",
+      "dismiss": "Închide"
+    }
+  }
+}
